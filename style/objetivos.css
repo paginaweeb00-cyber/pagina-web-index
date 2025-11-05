@@ -1,0 +1,39 @@
+/*---------------tipo de letra-------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Kapakana:wght@300..400&display=swap');
+
+/*-------------------titulo-----------------------------*/
+
+.cajita{
+
+
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  width: 100%;
+  height: 50px;
+
+}
+.cajita1{
+  display: flex;
+  justify-content: space-around;
+}
+
+
+
+.w3-third{
+  background-color: beige;
+  width: 100%;
+  height: 50px;
+  text-align: center;
+}
+
+.obje{
+  width: 100%;
+  height: auto;
+}
+.objg{
+  width: 100%;
+  height: auto;
+  font-size: 1.9em;
+  align-items: center;
+}
